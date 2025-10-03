@@ -1,0 +1,122 @@
+﻿:root {
+    --primary-color: #0d6efd;
+    --success-color: #198754;
+    --info-color: #0dcaf0;
+    --warning-color: #ffc107;
+    --danger-color: #dc3545;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.content-section {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    .card h2 {
+        font-size: 2.5rem;
+        font-weight: bold;
+        margin: 0;
+    }
+
+.table {
+    background: white;
+}
+
+    .table thead {
+        position: sticky;
+        top: 0;
+    }
+
+.btn {
+    border-radius: 5px;
+    padding: 8px 20px;
+    font-weight: 500;
+}
+
+.modal-header {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.status-available {
+    background-color: var(--success-color);
+    color: white;
+}
+
+.status-borrowed {
+    background-color: var(--danger-color);
+    color: white;
+}
+
+.status-overdue {
+    background-color: var(--warning-color);
+    color: black;
+}
+
+.action-btn {
+    margin: 0 2px;
+    padding: 5px 10px;
+    font-size: 0.875rem;
+}
+
+h2 {
+    color: #333;
+    font-weight: 600;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+    .nav-link:hover {
+        background-color: rgba(255,255,255,0.1);
+        border-radius: 5px;
+    }
+
+.table-responsive {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+@media (max-width: 768px) {
+    .content-section {
+        padding: 15px;
+    }
+
+    .card h2 {
+        font-size: 1.8rem;
+    }
+}
+
+
+.bgblue {
+    background: linear-gradient(135deg, var(--primary-color), #004499);
+}
